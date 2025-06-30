@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Magic am Dienstag
 DTSTART;TZID=Europe/Zurich:20250701T184500
 DTEND;TZID=Europe/Zurich:20250701T204500
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-07-01-1845-magic-am-dienstag@bern-events
 DESCRIPTION:Event: Magic am Dienstag\nSource: DracheNäscht\n
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern\, Switzerland
@@ -19,7 +19,7 @@ SUMMARY:Star Wars Unlimited Legends of the Force Prerelease im DracheNäsc
  ht
 DTSTART;TZID=Europe/Zurich:20250704T180000
 DTEND;TZID=Europe/Zurich:20250704T200000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-07-04-1800-star-wars-unlimited-@bern-events
 DESCRIPTION:Event: Star Wars Unlimited Legends of the Force Prerelease im 
  DracheNäscht\nSource: DracheNäscht\n
@@ -31,7 +31,7 @@ BEGIN:VEVENT
 SUMMARY:Magic am Dienstag
 DTSTART;TZID=Europe/Zurich:20250708T184500
 DTEND;TZID=Europe/Zurich:20250708T204500
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-07-08-1845-magic-am-dienstag@bern-events
 DESCRIPTION:Event: Magic am Dienstag\nSource: DracheNäscht\n
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern\, Switzerland
@@ -41,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:Star Wars Unlimited Treffen im DracheNäscht Bern
 DTSTART;TZID=Europe/Zurich:20250711T190000
 DTEND;TZID=Europe/Zurich:20250711T210000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-07-11-1900-star-wars-unlimited-@bern-events
 DESCRIPTION:Event: Star Wars Unlimited Treffen im DracheNäscht Bern\nSour
  ce: DracheNäscht\n
@@ -53,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:Dragon's Guild Bern
 DTSTART;TZID=Europe/Zurich:20250711T190000
 DTEND;TZID=Europe/Zurich:20250711T210000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-07-11-1900-dragon's-guild-bern@bern-events
 DESCRIPTION:Event: Dragon's Guild Bern\nSource: DracheNäscht\n
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern\, Switzerland
@@ -63,7 +63,7 @@ BEGIN:VEVENT
 SUMMARY:Magic am Dienstag
 DTSTART;TZID=Europe/Zurich:20250715T184500
 DTEND;TZID=Europe/Zurich:20250715T204500
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-07-15-1845-magic-am-dienstag@bern-events
 DESCRIPTION:Event: Magic am Dienstag\nSource: DracheNäscht\n
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern\, Switzerland
@@ -73,7 +73,7 @@ BEGIN:VEVENT
 SUMMARY:Magic am Dienstag
 DTSTART;TZID=Europe/Zurich:20250722T184500
 DTEND;TZID=Europe/Zurich:20250722T204500
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-07-22-1845-magic-am-dienstag@bern-events
 DESCRIPTION:Event: Magic am Dienstag\nSource: DracheNäscht\n
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern\, Switzerland
@@ -83,7 +83,7 @@ BEGIN:VEVENT
 SUMMARY:Star Wars Unlimited Treffen im DracheNäscht Bern
 DTSTART;TZID=Europe/Zurich:20250725T190000
 DTEND;TZID=Europe/Zurich:20250725T210000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-07-25-1900-star-wars-unlimited-@bern-events
 DESCRIPTION:Event: Star Wars Unlimited Treffen im DracheNäscht Bern\nSour
  ce: DracheNäscht\n
@@ -95,7 +95,7 @@ BEGIN:VEVENT
 SUMMARY:Dragon's Guild Bern
 DTSTART;TZID=Europe/Zurich:20250725T190000
 DTEND;TZID=Europe/Zurich:20250725T210000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-07-25-1900-dragon's-guild-bern@bern-events
 DESCRIPTION:Event: Dragon's Guild Bern\nSource: DracheNäscht\n
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern\, Switzerland
@@ -105,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:Magic Prerelease Edge of Eternities / Am Rande der Ewigkeiten
 DTSTART;TZID=Europe/Zurich:20250727T103000
 DTEND;TZID=Europe/Zurich:20250727T123000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-07-27-1030-magic-prerelease-edg@bern-events
 DESCRIPTION:Event: Magic Prerelease Edge of Eternities / Am Rande der Ewig
  keiten\nSource: DracheNäscht\n
@@ -117,7 +117,7 @@ BEGIN:VEVENT
 SUMMARY:Magic am Dienstag
 DTSTART;TZID=Europe/Zurich:20250729T184500
 DTEND;TZID=Europe/Zurich:20250729T204500
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-07-29-1845-magic-am-dienstag@bern-events
 DESCRIPTION:Event: Magic am Dienstag\nSource: DracheNäscht\n
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern\, Switzerland
@@ -127,7 +127,7 @@ BEGIN:VEVENT
 SUMMARY:Dragon's Guild Bern
 DTSTART;TZID=Europe/Zurich:20250808T190000
 DTEND;TZID=Europe/Zurich:20250808T210000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-08-08-1900-dragon's-guild-bern@bern-events
 DESCRIPTION:Event: Dragon's Guild Bern\nSource: DracheNäscht\n
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern\, Switzerland
@@ -137,7 +137,7 @@ BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20250815T193000
 DTEND;TZID=Europe/Zurich:20250815T213000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-08-15-1930-spielnacht-im-drache@bern-events
 DESCRIPTION:Event: Spielnacht im DracheNäscht\nSource: DracheNäscht\n
 LOCATION:DracheNäscht
@@ -147,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:Dragon's Guild Bern
 DTSTART;TZID=Europe/Zurich:20250822T190000
 DTEND;TZID=Europe/Zurich:20250822T210000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-08-22-1900-dragon's-guild-bern@bern-events
 DESCRIPTION:Event: Dragon's Guild Bern\nSource: DracheNäscht\n
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern\, Switzerland
@@ -157,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20250912T193000
 DTEND;TZID=Europe/Zurich:20250912T213000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-09-12-1930-spielnacht-im-drache@bern-events
 DESCRIPTION:Event: Spielnacht im DracheNäscht\nSource: DracheNäscht\n
 LOCATION:DracheNäscht
@@ -167,7 +167,7 @@ BEGIN:VEVENT
 SUMMARY:2. Krienser Tichu Plausch
 DTSTART;TZID=Europe/Zurich:20250921T093000
 DTEND;TZID=Europe/Zurich:20250921T113000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-09-21-0930-2.-krienser-tichu-pl@bern-events
 DESCRIPTION:Event: 2. Krienser Tichu Plausch\nSource: DracheNäscht\n
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern\, Switzerland
@@ -177,7 +177,7 @@ BEGIN:VEVENT
 SUMMARY:Magic Prerelease Marvel Spider-Man
 DTSTART;TZID=Europe/Zurich:20250921T103000
 DTEND;TZID=Europe/Zurich:20250921T123000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-09-21-1030-magic-prerelease-mar@bern-events
 DESCRIPTION:Event: Magic Prerelease Marvel Spider-Man\nSource: DracheNäsc
  ht\n
@@ -189,7 +189,7 @@ BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20251010T193000
 DTEND;TZID=Europe/Zurich:20251010T213000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-10-10-1930-spielnacht-im-drache@bern-events
 DESCRIPTION:Event: Spielnacht im DracheNäscht\nSource: DracheNäscht\n
 LOCATION:DracheNäscht
@@ -199,7 +199,7 @@ BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20251121T193000
 DTEND;TZID=Europe/Zurich:20251121T213000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-11-21-1930-spielnacht-im-drache@bern-events
 DESCRIPTION:Event: Spielnacht im DracheNäscht\nSource: DracheNäscht\n
 LOCATION:DracheNäscht
@@ -209,7 +209,7 @@ BEGIN:VEVENT
 SUMMARY:Tichu Team CH-Meisterschaft
 DTSTART;TZID=Europe/Zurich:20251122T120000
 DTEND;TZID=Europe/Zurich:20251122T140000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:drachenäscht-2025-11-22-1200-tichu-team-ch-meiste@bern-events
 DESCRIPTION:Event: Tichu Team CH-Meisterschaft\nSource: DracheNäscht\n
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern\, Switzerland
@@ -219,7 +219,7 @@ BEGIN:VEVENT
 SUMMARY:Jassen im Restaurant Brunello Kehrsatz
 DTSTART;TZID=Europe/Zurich:20250819T140000
 DTEND;TZID=Europe/Zurich:20250819T170000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:jassverzeichnis-2025-08-19-1400-jassen-im-restaurant@bern-events
 DESCRIPTION:Event: Jassen im Restaurant Brunello Kehrsatz\nSource: Jassver
  zeichnis\nType: Schieber (Partner zugelost)\nCards: französische Jasskart
@@ -232,7 +232,7 @@ BEGIN:VEVENT
 SUMMARY:Preisjassen Belp
 DTSTART;TZID=Europe/Zurich:20250822T140000
 DTEND;TZID=Europe/Zurich:20250822T170000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:jassverzeichnis-2025-08-22-1400-preisjassen-belp@bern-events
 DESCRIPTION:Event: Preisjassen Belp\nSource: Jassverzeichnis\nType: Schieb
  er (Partner zugelost)\nCards: französische Jasskarten\nDistance: 9.43 km 
@@ -245,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:EDJV-Differenzler Bern-City
 DTSTART;TZID=Europe/Zurich:20250902T190000
 DTEND;TZID=Europe/Zurich:20250902T220000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:jassverzeichnis-2025-09-02-1900-edjv-differenzler-be@bern-events
 DESCRIPTION:Event: EDJV-Differenzler Bern-City\nSource: Jassverzeichnis\nT
  ype: Differenzler\nCards: französische Jasskarten\nDistance: 1.05 km from
@@ -258,7 +258,7 @@ BEGIN:VEVENT
 SUMMARY:Schalterhalle Jassturnier
 DTSTART;TZID=Europe/Zurich:20250905T193000
 DTEND;TZID=Europe/Zurich:20250905T223000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:jassverzeichnis-2025-09-05-1930-schalterhalle-jasstu@bern-events
 DESCRIPTION:Event: Schalterhalle Jassturnier\nSource: Jassverzeichnis\nTyp
  e: Schieber (Partner zugelost)\nCards: französische Jasskarten\nDistance:
@@ -271,7 +271,7 @@ BEGIN:VEVENT
 SUMMARY:Coop-Jassturnier Wankdorf Bern
 DTSTART;TZID=Europe/Zurich:20250916T140000
 DTEND;TZID=Europe/Zurich:20250916T170000
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:jassverzeichnis-2025-09-16-1400-coop-jassturnier-wan@bern-events
 DESCRIPTION:Event: Coop-Jassturnier Wankdorf Bern\nSource: Jassverzeichnis
  \nType: Schieber (Partner zugelost)\nCards: französische Jasskarten\nDist
@@ -284,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:BÄRN SPIUT! 2025 - Das analoge Spielevent in Bern
 DTSTART;TZID=Europe/Zurich:20250913T110000
 DTEND;TZID=Europe/Zurich:20250913T235900
-DTSTAMP:20250630T093255Z
+DTSTAMP:20250630T095946Z
 UID:bärnspiut-2025-09-13-1100-bärn-spiut!-2025---d@bern-events
 DESCRIPTION:BÄRN SPIUT! 2025\nSamstag\, 13. September 2025\, 11:00-24:00\
  nVilla Stucki\, Seftigenstrasse 11\, Bern\nEintritt frei (Kollekte).\nEin 
