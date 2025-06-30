@@ -1,0 +1,155 @@
+# Bern Events ICS Generator
+
+A Python application that scrapes events from multiple sources in Bern, Switzerland, and generates a combined ICS calendar file.
+
+## Features
+
+- **Multi-source event collection**: Fetches events from DracheNäscht, Jassverzeichnis, and BÄRN SPIUT!
+- **Modular architecture**: Clean separation of concerns with dedicated scrapers and utilities
+- **Error handling**: Robust error handling with fallback mechanisms
+- **Logging**: Comprehensive logging for debugging and monitoring
+- **ICS generation**: Creates properly formatted ICS files with event details
+
+## Project Structure
+
+```
+calendar/
+├── src/
+│   ├── __init__.py
+│   ├── event_manager.py          # Main coordinator for all scrapers
+│   ├── scrapers/
+│   │   ├── __init__.py
+│   │   ├── drachenaescht_scraper.py  # DracheNäscht events scraper
+│   │   ├── jass_scraper.py           # Jass events scraper
+│   │   └── baern_spiut_scraper.py    # BÄRN SPIUT! events scraper
+│   └── utils/
+│       ├── __init__.py
+│       └── ics_generator.py      # ICS file generation utilities
+├── main.py                       # Main execution script
+├── requirements.txt              # Python dependencies
+└── README.md                     # This file
+```
+
+## Installation
+
+1. Clone or download this repository
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+## Usage
+
+### Basic Usage
+
+Run the main script to generate a combined ICS file:
+
+```bash
+python main.py
+```
+
+This will:
+1. Fetch events from all sources
+2. Display a summary of collected events
+3. Generate `all_bern_events.ics` file
+
+### Output
+
+The script generates an ICS file containing:
+- **DracheNäscht events**: Magic tournaments, Dragon's Guild, Spielnacht, etc.
+- **Jass events**: Jass tournaments and events near Bern
+- **BÄRN SPIUT!**: Annual board game event in Bern
+
+Each event includes:
+- Title and description
+- Date and time
+- Location
+- Source URL
+- Contact information
+
+## Event Sources
+
+### DracheNäscht (https://fatamorgana.ch/anlaesse)
+- Magic: The Gathering tournaments
+- Dragon's Guild role-playing events
+- Spielnacht (game nights)
+- Star Wars Unlimited events
+- Tichu tournaments
+
+### Jassverzeichnis (https://jassverzeichnis.ch)
+- Jass tournaments near Bern
+- Different Jass variants (Schieber, Differenzler, Coiffeur)
+- Distance information from Bern
+
+### BÄRN SPIUT! (https://www.spielpraxis.ch/b%C3%A4rn-spiut)
+- Annual board game event
+- Family-friendly activities
+- Food and drinks
+- Prototype testing
+
+## Configuration
+
+### Logging
+
+The application uses Python's logging module. You can adjust the log level by modifying the logging configuration in `main.py`:
+
+```python
+logging.basicConfig(level=logging.DEBUG)  # For more detailed logs
+```
+
+### Customization
+
+To add new event sources:
+
+1. Create a new scraper in `src/scrapers/`
+2. Inherit from a base scraper pattern
+3. Add the scraper to `EventManager` in `src/event_manager.py`
+
+## Error Handling
+
+The application includes robust error handling:
+
+- **Network errors**: Graceful fallback to sample events
+- **Parsing errors**: Individual event failures don't stop the entire process
+- **File I/O errors**: Proper error messages and cleanup
+
+## Dependencies
+
+- `requests`: HTTP requests for web scraping
+- `beautifulsoup4`: HTML parsing
+- `icalendar`: ICS file generation
+- `pytz`: Timezone handling
+
+## Troubleshooting
+
+### Common Issues
+
+1. **No events found**: Check internet connection and website availability
+2. **Import errors**: Ensure all dependencies are installed
+3. **Permission errors**: Check file write permissions in the current directory
+
+### Debug Mode
+
+For detailed debugging, run with debug logging:
+
+```python
+# In main.py, change logging level to:
+logging.basicConfig(level=logging.DEBUG)
+```
+
+## Contributing
+
+To contribute to this project:
+
+1. Follow the existing code structure
+2. Add proper error handling and logging
+3. Include type hints for all functions
+4. Test with different event sources
+
+## License
+
+This project is open source. Feel free to modify and distribute.
+
+## Support
+
+For issues or questions, please check the logging output for detailed error information. 
