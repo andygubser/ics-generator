@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//You.com AI//Monthly@Vigehalle//DE
+CALSCALE:GREGORIAN
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Zurich:20260204T170000
+DTEND;TZID=Europe/Zurich:20260204T190000
+SUMMARY:Monthly@Vigehalle – meine Persönlichkeitsstärken (PERMA)
+LOCATION:Vigehalle (ehem. Restaurant), Effingerstrasse 51, 3008 Bern
+DESCRIPTION:Monatlich treffen sich offene Geister in einer Gruppe von max. 15 Teilnehmenden in ungezwungener Atmosphäre in der "Vigehalle" in Bern und widmen sich erlebnisorientiert einem Schwerpunktthema. Plätze sind auf 15 begrenzt. First come, first serve.
+URL:https://weiter-lernen.ch/mein-lernweg-2026?hs_preview=JKZPhtTK-303990794461
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Zurich:20260305T170000
+DTEND;TZID=Europe/Zurich:20260305T190000
+SUMMARY:Monthly@Vigehalle – meine selbstbewusste Positionierung
+LOCATION:Vigehalle (ehem. Restaurant), Effingerstrasse 51, 3008 Bern
+DESCRIPTION:Monatlich treffen sich offene Geister in einer Gruppe von max. 15 Teilnehmenden in ungezwungener Atmosphäre in der "Vigehalle" in Bern und widmen sich erlebnisorientiert einem Schwerpunktthema. Plätze sind auf 15 begrenzt. First come, first serve.
+URL:https://weiter-lernen.ch/mein-lernweg-2026?hs_preview=JKZPhtTK-303990794461
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Zurich:20260331T170000
+DTEND;TZID=Europe/Zurich:20260331T190000
+SUMMARY:Monthly@Vigehalle – systemische Führung
+LOCATION:Vigehalle (ehem. Restaurant), Effingerstrasse 51, 3008 Bern
+DESCRIPTION:Monatlich treffen sich offene Geister in einer Gruppe von max. 15 Teilnehmenden in ungezwungener Atmosphäre in der "Vigehalle" in Bern und widmen sich erlebnisorientiert einem Schwerpunktthema. Plätze sind auf 15 begrenzt. First come, first serve.
+URL:https://weiter-lernen.ch/mein-lernweg-2026?hs_preview=JKZPhtTK-303990794461
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Zurich:20260507T170000
+DTEND;TZID=Europe/Zurich:20260507T190000
+SUMMARY:Monthly@Vigehalle – meine Persönlichkeitsstärken
+LOCATION:Vigehalle (ehem. Restaurant), Effingerstrasse 51, 3008 Bern
+DESCRIPTION:Monatlich treffen sich offene Geister in einer Gruppe von max. 15 Teilnehmenden in ungezwungener Atmosphäre in der "Vigehalle" in Bern und widmen sich erlebnisorientiert einem Schwerpunktthema. Plätze sind auf 15 begrenzt. First come, first serve.
+URL:https://weiter-lernen.ch/mein-lernweg-2026?hs_preview=JKZPhtTK-303990794461
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Zurich:20260603T170000
+DTEND;TZID=Europe/Zurich:20260603T190000
+SUMMARY:Monthly@Vigehalle – Veränderungen meistern
+LOCATION:Vigehalle (ehem. Restaurant), Effingerstrasse 51, 3008 Bern
+DESCRIPTION:Monatlich treffen sich offene Geister in einer Gruppe von max. 15 Teilnehmenden in ungezwungener Atmosphäre in der "Vigehalle" in Bern und widmen sich erlebnisorientiert einem Schwerpunktthema. Plätze sind auf 15 begrenzt. First come, first serve.
+URL:https://weiter-lernen.ch/mein-lernweg-2026?hs_preview=JKZPhtTK-303990794461
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Zurich:20260902T170000
+DTEND;TZID=Europe/Zurich:20260902T190000
+SUMMARY:Monthly@Vigehalle – meine selbstbewusste Positionierung
+LOCATION:Vigehalle (ehem. Restaurant), Effingerstrasse 51, 3008 Bern
+DESCRIPTION:Monatlich treffen sich offene Geister in einer Gruppe von max. 15 Teilnehmenden in ungezwungener Atmosphäre in der "Vigehalle" in Bern und widmen sich erlebnisorientiert einem Schwerpunktthema. Plätze sind auf 15 begrenzt. First come, first serve.
+URL:https://weiter-lernen.ch/mein-lernweg-2026?hs_preview=JKZPhtTK-303990794461
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Zurich:20261105T170000
+DTEND;TZID=Europe/Zurich:20261105T190000
+SUMMARY:Monthly@Vigehalle – systemische Führung
+LOCATION:Vigehalle (ehem. Restaurant), Effingerstrasse 51, 3008 Bern
+DESCRIPTION:Monatlich treffen sich offene Geister in einer Gruppe von max. 15 Teilnehmenden in ungezwungener Atmosphäre in der "Vigehalle" in Bern und widmen sich erlebnisorientiert einem Schwerpunktthema. Plätze sind auf 15 begrenzt. First come, first serve.
+URL:https://weiter-lernen.ch/mein-lernweg-2026?hs_preview=JKZPhtTK-303990794461
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Zurich:20261203T170000
+DTEND;TZID=Europe/Zurich:20261203T190000
+SUMMARY:Monthly@Vigehalle – Veränderungen meistern
+LOCATION:Vigehalle (ehem. Restaurant), Effingerstrasse 51, 3008 Bern
+DESCRIPTION:Monatlich treffen sich offene Geister in einer Gruppe von max. 15 Teilnehmenden in ungezwungener Atmosphäre in der "Vigehalle" in Bern und widmen sich erlebnisorientiert einem Schwerpunktthema. Plätze sind auf 15 begrenzt. First come, first serve.
+URL:https://weiter-lernen.ch/mein-lernweg-2026?hs_preview=JKZPhtTK-303990794461
+END:VEVENT
+
+END:VCALENDAR

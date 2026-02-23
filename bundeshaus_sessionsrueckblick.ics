@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bundeshaus Event//calendar//
+DESCRIPTION:Sessionsrückblick mit Führung durch Kathrin Bertschy im Bund
+ eshaus
+NAME:Bundeshaus Sessionsrückblick
+BEGIN:VEVENT
+SUMMARY:Sessionsrückblick mit Führung durch Kathrin Bertschy
+DTSTART;TZID=Europe/Zurich:20250923T170000
+DTEND;TZID=Europe/Zurich:20250923T180000
+DTSTAMP:20250901T171113Z
+UID:kathrinbertschy-2025-09-23-1700-sessionsrückblick-mi@bern-events
+DESCRIPTION:Event: Sessionsrückblick mit Führung durch Kathrin Bertschy\
+ nSource: Kathrin Bertschy\n
+LOCATION:Bundeshaus\, Treffpunkt Bundeshausterrasse
+END:VEVENT
+END:VCALENDAR

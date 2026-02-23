@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Churfirsten Trail Run//calendar//
+DESCRIPTION:Churfirsten Trail Run 2026 - Let's run wild!
+NAME:Churfirsten Trail Run 2026
+BEGIN:VEVENT
+SUMMARY:Churfirsten Trail Run 2026
+DTSTART;TZID=Europe/Zurich:20260829T080000
+DTEND;TZID=Europe/Zurich:20260829T180000
+DTSTAMP:20250901T193013Z
+UID:churfirstentrailrun-2026-08-29-0800-churfirsten-trail-ru@bern-events
+DESCRIPTION:Event: Churfirsten Trail Run 2026\nSource: Churfirsten Trail R
+ un\n
+LOCATION:Toggenburg\, Switzerland
+URL:https://www.churfirsten-trailrun.ch
+END:VEVENT
+END:VCALENDAR

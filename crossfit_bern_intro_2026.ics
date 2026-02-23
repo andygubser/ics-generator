@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CrossFit Bern//Intro Course//
+DESCRIPTION:4-wöchiger Introkurs bei CrossFit Bern Wyler
+NAME:CrossFit Bern Intro Course
+BEGIN:VEVENT
+SUMMARY:CrossFit Bern Intro Course (1/7)
+DTSTART;TZID=Europe/Zurich:20260310T190000
+DTEND;TZID=Europe/Zurich:20260310T200000
+DTSTAMP:20260223T070000Z
+UID:crossfitbern-intro-2026-03-10@bern-events
+DESCRIPTION:CrossFit Bern – Intro Course (1/7)\nGeführter Einstieg ins Cr
+ ossFit-Training in kleiner Gruppe.\nKosten: CHF 125.–\nTel: 079 438 12 30
+LOCATION:CrossFit Bern Wyler\, Wylerringstrasse 36\, 3014 Bern
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CrossFit Bern Intro Course (2/7)
+DTSTART;TZID=Europe/Zurich:20260313T180000
+DTEND;TZID=Europe/Zurich:20260313T190000
+DTSTAMP:20260223T070000Z
+UID:crossfitbern-intro-2026-03-13@bern-events
+DESCRIPTION:CrossFit Bern – Intro Course (2/7)\nGeführter Einstieg ins Cr
+ ossFit-Training in kleiner Gruppe.\nKosten: CHF 125.–\nTel: 079 438 12 30
+LOCATION:CrossFit Bern Wyler\, Wylerringstrasse 36\, 3014 Bern
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CrossFit Bern Intro Course (3/7)
+DTSTART;TZID=Europe/Zurich:20260317T190000
+DTEND;TZID=Europe/Zurich:20260317T200000
+DTSTAMP:20260223T070000Z
+UID:crossfitbern-intro-2026-03-17@bern-events
+DESCRIPTION:CrossFit Bern – Intro Course (3/7)\nGeführter Einstieg ins Cr
+ ossFit-Training in kleiner Gruppe.\nKosten: CHF 125.–\nTel: 079 438 12 30
+LOCATION:CrossFit Bern Wyler\, Wylerringstrasse 36\, 3014 Bern
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CrossFit Bern Intro Course (4/7)
+DTSTART;TZID=Europe/Zurich:20260320T180000
+DTEND;TZID=Europe/Zurich:20260320T190000
+DTSTAMP:20260223T070000Z
+UID:crossfitbern-intro-2026-03-20@bern-events
+DESCRIPTION:CrossFit Bern – Intro Course (4/7)\nGeführter Einstieg ins Cr
+ ossFit-Training in kleiner Gruppe.\nKosten: CHF 125.–\nTel: 079 438 12 30
+LOCATION:CrossFit Bern Wyler\, Wylerringstrasse 36\, 3014 Bern
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CrossFit Bern Intro Course (5/7)
+DTSTART;TZID=Europe/Zurich:20260324T190000
+DTEND;TZID=Europe/Zurich:20260324T200000
+DTSTAMP:20260223T070000Z
+UID:crossfitbern-intro-2026-03-24@bern-events
+DESCRIPTION:CrossFit Bern – Intro Course (5/7)\nGeführter Einstieg ins Cr
+ ossFit-Training in kleiner Gruppe.\nKosten: CHF 125.–\nTel: 079 438 12 30
+LOCATION:CrossFit Bern Wyler\, Wylerringstrasse 36\, 3014 Bern
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CrossFit Bern Intro Course (6/7)
+DTSTART;TZID=Europe/Zurich:20260327T180000
+DTEND;TZID=Europe/Zurich:20260327T190000
+DTSTAMP:20260223T070000Z
+UID:crossfitbern-intro-2026-03-27@bern-events
+DESCRIPTION:CrossFit Bern – Intro Course (6/7)\nGeführter Einstieg ins Cr
+ ossFit-Training in kleiner Gruppe.\nKosten: CHF 125.–\nTel: 079 438 12 30
+LOCATION:CrossFit Bern Wyler\, Wylerringstrasse 36\, 3014 Bern
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CrossFit Bern Intro Course (7/7)
+DTSTART;TZID=Europe/Zurich:20260331T190000
+DTEND;TZID=Europe/Zurich:20260331T200000
+DTSTAMP:20260223T070000Z
+UID:crossfitbern-intro-2026-03-31@bern-events
+DESCRIPTION:CrossFit Bern – Intro Course (7/7)\nGeführter Einstieg ins Cr
+ ossFit-Training in kleiner Gruppe.\nKosten: CHF 125.–\nTel: 079 438 12 30
+LOCATION:CrossFit Bern Wyler\, Wylerringstrasse 36\, 3014 Bern
+END:VEVENT
+END:VCALENDAR
