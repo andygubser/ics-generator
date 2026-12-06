@@ -10,11 +10,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Zurich
 BEGIN:VEVENT
-SUMMARY:Spielnacht im DracheNäscht | Anlässe | DracheNäscht & Fata Morg
- ana
+SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270129T193000
 DTEND;TZID=Europe/Zurich:20270130T003000
-DTSTAMP:20261206T164326Z
+DTSTAMP:20261206T164441Z
 UID:aeb52daf64df4e3f@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
@@ -22,11 +21,10 @@ LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern
 URL:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49635444
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Spielnacht im DracheNäscht | Anlässe | DracheNäscht & Fata Morg
- ana
+SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270212T193000
 DTEND;TZID=Europe/Zurich:20270213T003000
-DTSTAMP:20261206T164326Z
+DTSTAMP:20261206T164441Z
 UID:664b431750817b98@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
@@ -34,11 +32,10 @@ LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern
 URL:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49635444
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Spielnacht im DracheNäscht | Anlässe | DracheNäscht & Fata Morg
- ana
+SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270312T193000
 DTEND;TZID=Europe/Zurich:20270313T003000
-DTSTAMP:20261206T164326Z
+DTSTAMP:20261206T164441Z
 UID:98948e8b1f3aabd5@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
@@ -46,11 +43,10 @@ LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern
 URL:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49635444
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Spielnacht im DracheNäscht | Anlässe | DracheNäscht & Fata Morg
- ana
+SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270423T193000
 DTEND;TZID=Europe/Zurich:20270424T003000
-DTSTAMP:20261206T164326Z
+DTSTAMP:20261206T164441Z
 UID:508ca8d04baf207f@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
