@@ -153,3 +153,29 @@ This project is open source. Feel free to modify and distribute.
 ## Support
 
 For issues or questions, please check the logging output for detailed error information. 
+## Subscribable feeds (automatic, for Proton Calendar etc.)
+
+`feeds/` builds **subscribable** ICS feeds and GitHub Actions keeps them up to date.
+
+- Config: `feeds/config.yaml` — one entry per feed, each with one or more sources
+- Output: `docs/<feed-id>.ics` and `docs/all.ics` (all feeds merged)
+- Schedule: `.github/workflows/feeds.yml` — 1st of each month, plus manual run ("Run workflow")
+- Feed URL (GitHub Pages, source = branch `main`, folder `/docs`):
+  `https://andygubser.github.io/ics-generator/spielnacht.ics`
+
+Behaviour: past events are kept, events that disappear from a page are removed,
+and if a source fails, its previous events are kept and the workflow run fails (GitHub emails you).
+
+Run locally:
+
+```bash
+pip install -r requirements.txt
+python -m feeds.build
+```
+
+### Adding a source
+
+1. Same page type (a fatamorgana.ch event page): just add another entry in `feeds/config.yaml`
+   (`type: fatamorgana_event`, `url: ...`).
+2. New site: add `feeds/sources/<site>.py` with `fetch(cfg, tz) -> list[Event]`
+   and register it in `feeds/sources/__init__.py` under a new `type`.

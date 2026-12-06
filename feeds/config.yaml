@@ -1,0 +1,21 @@
+# Subscribable calendar feeds.
+# Each feed becomes docs/<id>.ics, served by GitHub Pages at
+#   https://<user>.github.io/ics-generator/<id>.ics
+# All feeds are additionally merged into docs/all.ics.
+#
+# To add a new source: add an entry under `sources` of an existing feed
+# (or add a new feed). `type` must be registered in feeds/sources/__init__.py.
+
+timezone: Europe/Zurich
+
+feeds:
+  - id: spielnacht
+    name: Spielnacht DracheNäscht
+    description: Spielnacht im DracheNäscht, Rathausgasse 52, Bern (fatamorgana.ch)
+    sources:
+      - type: fatamorgana_event
+        url: https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49635444
+        # Fallbacks, used only if the page doesn't state them:
+        default_start: "19:30"
+        default_end: "00:30"
+        location: DracheNäscht, Rathausgasse 52, 3011 Bern
