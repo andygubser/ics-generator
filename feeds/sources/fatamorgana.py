@@ -42,7 +42,8 @@ def _title(soup: BeautifulSoup) -> str:
         if tag:
             text = tag.get("content") if tag.name == "meta" else tag.get_text(" ", strip=True)
             if text:
-                return re.sub(r"\s*[|–-]\s*Fata Morgana.*$", "", text, flags=re.I).strip()
+                # "Spielnacht im DracheNäscht | Anlässe | DracheNäscht & Fata Morgana"
+                return re.split(r"\s+[|–]\s+", text)[0].strip()
     return "Event"
 
 
