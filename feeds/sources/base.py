@@ -12,6 +12,8 @@ from datetime import date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 log = logging.getLogger("feeds")
 
@@ -19,6 +21,10 @@ USER_AGENT = "Mozilla/5.0 (compatible; ics-generator/1.0; +https://github.com/an
 
 _SESSION = requests.Session()
 _SESSION.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "de-CH,de;q=0.9,en;q=0.8"})
+# Runners occasionally lose connections; retry a few times (waits 5, 10, 20 s).
+_RETRY = Retry(total=3, backoff_factor=5, status_forcelist=[429, 500, 502, 503, 504], allowed_methods=["GET"])
+_SESSION.mount("https://", HTTPAdapter(max_retries=_RETRY))
+_SESSION.mount("http://", HTTPAdapter(max_retries=_RETRY))
 
 
 @dataclass
