@@ -12,7 +12,9 @@ Config keys (besides `type: eventin`):
     exclude_categories: [vorstandssitzung]    (optional)
     title_include:      "jglp"                regex, case-insensitive (optional)
     title_exclude:      "test"                regex, case-insensitive (optional)
-    max_age_days:       730                   ignore posts published longer ago
+    max_age_days:       730                   ignore posts not edited for longer (posts
+                                              are often reused for a new date, so the
+                                              publish date says little)
     max_span_days:      7                     longer date ranges are recurring-series
                                               parents (their dates are separate posts)
 """
@@ -117,7 +119,7 @@ def fetch_eventin(cfg: dict, tz: ZoneInfo) -> list[Event]:
     params = {
         "per_page": 100,
         "_fields": "id,link,title",
-        "after": (datetime.now(timezone.utc) - timedelta(days=max_age)).strftime("%Y-%m-%dT%H:%M:%S"),
+        "modified_after": (datetime.now(timezone.utc) - timedelta(days=max_age)).strftime("%Y-%m-%dT%H:%M:%S"),
     }
     cats = _category_ids(api, cfg.get("categories"))
     excl = _category_ids(api, cfg.get("exclude_categories"))
