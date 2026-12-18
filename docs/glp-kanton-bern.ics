@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:Mittags-Lunch Frauennetzwerk GLP Kt. Bern
 DTSTART;TZID=Europe/Zurich:20261201T114500
 DTEND;TZID=Europe/Zurich:20261201T133000
-DTSTAMP:20261218T122431Z
+DTSTAMP:20261218T123208Z
 UID:1efae4f78a735659@ics-generator
 DESCRIPTION:Sei dabei am Mittags-Lunch Frauennetzwerk GLP Kanton Bern.Wan
  n: Dienstag\, 1. Dezember 2026\, 11.45 - 13.30 UhrWo: Sitzungszimmer im B
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:Frauen-Power für die Nationalratswahlen 2027!
 DTSTART;TZID=Europe/Zurich:20270119T181500
 DTEND;TZID=Europe/Zurich:20270119T190000
-DTSTAMP:20261218T122431Z
+DTSTAMP:20261218T123208Z
 UID:3f861563e4719d7b@ics-generator
 DESCRIPTION:Noch vor unserer Mitgliederversammlung findet ein Info-Anlass 
  für Frauen rund um die Nationalratswahlen und die Kandidaturmöglichkeite
@@ -42,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:Mitgliederversammlung Kanton Bern Winter
 DTSTART;TZID=Europe/Zurich:20270119T190000
 DTEND;TZID=Europe/Zurich:20270119T210000
-DTSTAMP:20261218T122431Z
+DTSTAMP:20261218T123208Z
 UID:efb31a6a0d5eafb2@ics-generator
 DESCRIPTION:Die Einladung wurde an alle Mitglieder und Sympathisantinnen u
  nd Sympathisanten per Mail gesendet. Keine Einladung erhalten? Melde dich 
@@ -56,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:Mitgliederversammlung Kanton Bern Sommer
 DTSTART;TZID=Europe/Zurich:20270824T190000
 DTEND;TZID=Europe/Zurich:20270824T210000
-DTSTAMP:20261218T122431Z
+DTSTAMP:20261218T123208Z
 UID:585a6f84fe418547@ics-generator
 DESCRIPTION:Die Einladung wurde an alle Mitglieder und Sympathisantinnen u
  nd Sympathisanten per Mail gesendet. Keine Einladung erhalten? Melde dich 
@@ -70,7 +70,7 @@ BEGIN:VEVENT
 SUMMARY:Mitgliederversammlung Kanton Bern Herbst
 DTSTART;TZID=Europe/Zurich:20271110T190000
 DTEND;TZID=Europe/Zurich:20271110T210000
-DTSTAMP:20261218T122431Z
+DTSTAMP:20261218T123208Z
 UID:a9456aebfc1b0172@ics-generator
 DESCRIPTION:Die Einladung wurde an alle Mitglieder und Sympathisantinnen u
  nd Sympathisanten per Mail gesendet. Keine Einladung erhalten? Melde dich 

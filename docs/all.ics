@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:Mittags-Lunch Frauennetzwerk GLP Kt. Bern
 DTSTART;TZID=Europe/Zurich:20261201T114500
 DTEND;TZID=Europe/Zurich:20261201T133000
-DTSTAMP:20261218T122431Z
+DTSTAMP:20261218T123208Z
 UID:1efae4f78a735659@ics-generator
 DESCRIPTION:Sei dabei am Mittags-Lunch Frauennetzwerk GLP Kanton Bern.Wan
  n: Dienstag\, 1. Dezember 2026\, 11.45 - 13.30 UhrWo: Sitzungszimmer im B
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:Frauen-Power für die Nationalratswahlen 2027!
 DTSTART;TZID=Europe/Zurich:20270119T181500
 DTEND;TZID=Europe/Zurich:20270119T190000
-DTSTAMP:20261218T122431Z
+DTSTAMP:20261218T123208Z
 UID:3f861563e4719d7b@ics-generator
 DESCRIPTION:Noch vor unserer Mitgliederversammlung findet ein Info-Anlass 
  für Frauen rund um die Nationalratswahlen und die Kandidaturmöglichkeite
@@ -41,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:Mitgliederversammlung Kanton Bern Winter
 DTSTART;TZID=Europe/Zurich:20270119T190000
 DTEND;TZID=Europe/Zurich:20270119T210000
-DTSTAMP:20261218T122431Z
+DTSTAMP:20261218T123208Z
 UID:efb31a6a0d5eafb2@ics-generator
 DESCRIPTION:Die Einladung wurde an alle Mitglieder und Sympathisantinnen u
  nd Sympathisanten per Mail gesendet. Keine Einladung erhalten? Melde dich 
@@ -55,7 +55,7 @@ BEGIN:VEVENT
 SUMMARY:Delegiertenversammlung
 DTSTART;TZID=Europe/Zurich:20270123T100000
 DTEND;TZID=Europe/Zurich:20270123T160000
-DTSTAMP:20261218T122420Z
+DTSTAMP:20261218T123157Z
 UID:ec909e6b745f0c00@ics-generator
 DESCRIPTION:https://glp.swiss/events/delegiertenversammlung-11/
 LOCATION:tbd
@@ -66,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270129T193000
 DTEND;TZID=Europe/Zurich:20270130T003000
-DTSTAMP:20261218T122316Z
+DTSTAMP:20261218T123057Z
 UID:aeb52daf64df4e3f@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
@@ -79,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:CinCin in Zürich🍻
 DTSTART;TZID=Europe/Zurich:20270203T183000
 DTEND;TZID=Europe/Zurich:20270203T203000
-DTSTAMP:20261218T122542Z
+DTSTAMP:20261218T123254Z
 UID:a2d6d72f60ad1c9b@ics-generator
 DESCRIPTION:Dich erwartet ein lustiges Debattierspiel und spannende Diskus
  sionen mit unserer Community.\n\nhttps://www.glplab.ch/2026/11/27/cincin-i
@@ -89,10 +89,23 @@ URL:https://www.glplab.ch/2026/11/27/cincin-in-zuerich/
 X-ICSGEN-SOURCE:glplab|https://www.glplab.ch/veranstaltungen/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Netzwerktreffen (offene Vorstandssitzung) der queerGLP
+DTSTART;TZID=Europe/Zurich:20270209T183000
+DTEND;TZID=Europe/Zurich:20270209T210000
+DTSTAMP:20261218T123157Z
+UID:cfa0e493293a5bfb@ics-generator
+DESCRIPTION:Wir besprechen aktuelle Themen aus der Politik und planen komm
+ ende Events!\n\nhttps://glp.swiss/events/netzwerktreffen-offene-vorstandss
+ itzung/
+LOCATION:Online
+URL:https://glp.swiss/events/netzwerktreffen-offene-vorstandssitzung/
+X-ICSGEN-SOURCE:eventin|https://glp.swiss
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270212T193000
 DTEND;TZID=Europe/Zurich:20270213T003000
-DTSTAMP:20261218T122316Z
+DTSTAMP:20261218T123057Z
 UID:664b431750817b98@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
@@ -105,7 +118,7 @@ BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270312T193000
 DTEND;TZID=Europe/Zurich:20270313T003000
-DTSTAMP:20261218T122316Z
+DTSTAMP:20261218T123057Z
 UID:98948e8b1f3aabd5@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
@@ -118,7 +131,7 @@ BEGIN:VEVENT
 SUMMARY:Online-MV 👩‍💻
 DTSTART;TZID=Europe/Zurich:20270315T190000
 DTEND;TZID=Europe/Zurich:20270315T203000
-DTSTAMP:20261218T122542Z
+DTSTAMP:20261218T123254Z
 UID:2c19a0d00e7af676@ics-generator
 DESCRIPTION:Unsere ordentliche Mitgliederversammlung. Für Mitglieder und 
  Interessierte.\n\nhttps://www.glplab.ch/2026/12/18/lab-mv-online/
@@ -130,7 +143,7 @@ BEGIN:VEVENT
 SUMMARY:Netzwerktreffen (offene Vorstandssitzung) der queerGLP
 DTSTART;TZID=Europe/Zurich:20270407T183000
 DTEND;TZID=Europe/Zurich:20270407T200000
-DTSTAMP:20261218T122420Z
+DTSTAMP:20261218T123157Z
 UID:7bec87637d260fba@ics-generator
 DESCRIPTION:Wir besprechen aktuelle Themen aus der Politik und planen komm
  ende Events!\n\nhttps://glp.swiss/events/netzwerktreffen-offene-vorstandss
@@ -143,7 +156,7 @@ BEGIN:VEVENT
 SUMMARY:CinCin in Zug 🍹
 DTSTART;TZID=Europe/Zurich:20270407T183000
 DTEND;TZID=Europe/Zurich:20270407T203000
-DTSTAMP:20261218T122542Z
+DTSTAMP:20261218T123254Z
 UID:0e94208a98830457@ics-generator
 DESCRIPTION:Nach einem Input zu Cybersecurity kannst du dich mit gleich- u
  nd ähnlichgesinnten austauschen.\n\nhttps://www.glplab.ch/2026/12/18/cinc
@@ -156,7 +169,7 @@ BEGIN:VEVENT
 SUMMARY:Delegiertenversammlung
 DTSTART;TZID=Europe/Zurich:20270417T100000
 DTEND;TZID=Europe/Zurich:20270417T160000
-DTSTAMP:20261218T122420Z
+DTSTAMP:20261218T123157Z
 UID:e1674fbf44adfa42@ics-generator
 DESCRIPTION:https://glp.swiss/events/delegiertenversammlung-12/
 LOCATION:tbd
@@ -167,7 +180,7 @@ BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270423T193000
 DTEND;TZID=Europe/Zurich:20270424T003000
-DTSTAMP:20261218T122316Z
+DTSTAMP:20261218T123057Z
 UID:508ca8d04baf207f@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
@@ -180,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:Zurich Pride
 DTSTART;TZID=Europe/Zurich:20270612T120000
 DTEND;TZID=Europe/Zurich:20270612T200000
-DTSTAMP:20261218T122420Z
+DTSTAMP:20261218T123157Z
 UID:ecdf53ba71595ddf@ics-generator
 DESCRIPTION:Am Freitag 11. & Samstag 12. Juni 2027 findet in Zürich die Z
  urich Pride statt. Wir möchten bei der Demonstration am 12. Juni gemeinsa
@@ -193,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:Geneva Pride – 30th anniversary of Romandie Pride
 DTSTART;TZID=Europe/Zurich:20270710T120000
 DTEND;TZID=Europe/Zurich:20270710T200000
-DTSTAMP:20261218T122420Z
+DTSTAMP:20261218T123157Z
 UID:0cf116b82e61a13c@ics-generator
 DESCRIPTION:Am Samstag\, 10. Juli 2027 findet die Geneva Pride statt.Begle
  ite uns an diesen tollen Anlässen und komm vorbei\, um deine Unterstützu
@@ -206,7 +219,7 @@ BEGIN:VEVENT
 SUMMARY:Delegiertenversammlung
 DTSTART;TZID=Europe/Zurich:20270821T100000
 DTEND;TZID=Europe/Zurich:20270821T160000
-DTSTAMP:20261218T122420Z
+DTSTAMP:20261218T123157Z
 UID:425fab1c3907b4e2@ics-generator
 DESCRIPTION:https://glp.swiss/events/delegiertenversammlung-13/
 LOCATION:tbd
@@ -217,7 +230,7 @@ BEGIN:VEVENT
 SUMMARY:Mitgliederversammlung Kanton Bern Sommer
 DTSTART;TZID=Europe/Zurich:20270824T190000
 DTEND;TZID=Europe/Zurich:20270824T210000
-DTSTAMP:20261218T122431Z
+DTSTAMP:20261218T123208Z
 UID:585a6f84fe418547@ics-generator
 DESCRIPTION:Die Einladung wurde an alle Mitglieder und Sympathisantinnen u
  nd Sympathisanten per Mail gesendet. Keine Einladung erhalten? Melde dich 
@@ -231,7 +244,7 @@ BEGIN:VEVENT
 SUMMARY:Netzwerktreffen (offene Vorstandssitzung) der queerGLP
 DTSTART;TZID=Europe/Zurich:20270909T183000
 DTEND;TZID=Europe/Zurich:20270909T200000
-DTSTAMP:20261218T122420Z
+DTSTAMP:20261218T123157Z
 UID:f7aa62d5fe28140a@ics-generator
 DESCRIPTION:Wir besprechen aktuelle Themen aus der Politik und planen komm
  ende Events!\n\nhttps://glp.swiss/events/netzwerktreffen-offene-vorstandss
@@ -244,7 +257,7 @@ BEGIN:VEVENT
 SUMMARY:CinCin in Zürich 🍸
 DTSTART;TZID=Europe/Zurich:20271103T183000
 DTEND;TZID=Europe/Zurich:20271103T203000
-DTSTAMP:20261218T122542Z
+DTSTAMP:20261218T123254Z
 UID:af9edf3d691cd54c@ics-generator
 DESCRIPTION:Lass uns bei einem Drink über spannende Projekte und deine Vi
  sionen sprechen. Wir freuen uns\, mit dir anzustossen.\n\nhttps://www.glpl
@@ -257,7 +270,7 @@ BEGIN:VEVENT
 SUMMARY:Mitgliederversammlung Kanton Bern Herbst
 DTSTART;TZID=Europe/Zurich:20271110T190000
 DTEND;TZID=Europe/Zurich:20271110T210000
-DTSTAMP:20261218T122431Z
+DTSTAMP:20261218T123208Z
 UID:a9456aebfc1b0172@ics-generator
 DESCRIPTION:Die Einladung wurde an alle Mitglieder und Sympathisantinnen u
  nd Sympathisanten per Mail gesendet. Keine Einladung erhalten? Melde dich 
@@ -271,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:Delegiertenversammlung
 DTSTART;TZID=Europe/Zurich:20271113T100000
 DTEND;TZID=Europe/Zurich:20271113T160000
-DTSTAMP:20261218T122420Z
+DTSTAMP:20261218T123157Z
 UID:6a7cf93da4466c14@ics-generator
 DESCRIPTION:https://glp.swiss/events/delegiertenversammlung-14/
 LOCATION:tbd
@@ -282,7 +295,7 @@ BEGIN:VEVENT
 SUMMARY:Netzwerktreffen (offene Vorstandssitzung) der queerGLP
 DTSTART;TZID=Europe/Zurich:20271116T183000
 DTEND;TZID=Europe/Zurich:20271116T200000
-DTSTAMP:20261218T122420Z
+DTSTAMP:20261218T123157Z
 UID:5ca832cf9f8fa23d@ics-generator
 DESCRIPTION:Wir besprechen aktuelle Themen aus der Politik und planen komm
  ende Events!\n\nhttps://glp.swiss/events/netzwerktreffen-offene-vorstandss
