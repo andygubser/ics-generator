@@ -2,7 +2,7 @@ name: Build ICS feeds
 
 on:
   schedule:
-    - cron: "17 5 1 * *"   # 1st of every month, ~06:17 Zurich
+    - cron: "17 5 * * 1"   # every Monday, ~06:17 Zurich
   workflow_dispatch: {}
   push:
     paths:
@@ -19,6 +19,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 

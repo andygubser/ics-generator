@@ -159,9 +159,20 @@ For issues or questions, please check the logging output for detailed error info
 
 - Config: `feeds/config.yaml` — one entry per feed, each with one or more sources
 - Output: `docs/<feed-id>.ics` and `docs/all.ics` (all feeds merged)
-- Schedule: `.github/workflows/feeds.yml` — 1st of each month, plus manual run ("Run workflow")
-- Feed URL (GitHub Pages, source = branch `main`, folder `/docs`):
-  `https://andygubser.github.io/ics-generator/spielnacht.ics`
+- Schedule: `.github/workflows/feeds.yml` — every Monday, plus manual run ("Run workflow")
+- Feed URLs (GitHub Pages, source = branch `main`, folder `/docs`):
+  `https://andygubser.github.io/ics-generator/<feed-id>.ics`, e.g. `all.ics` (everything)
+
+| Feed id | Content | Source |
+|---|---|---|
+| `spielnacht` | Spielnacht im DracheNäscht | fatamorgana.ch event page |
+| `glp-schweiz` | GLP Schweiz agenda (without lab events and board meetings) | glp.swiss (Eventin) |
+| `glp-kanton-bern` | GLP Kanton Bern | be.glp.swiss, categories kanton-bern / event-kanton-bern |
+| `glp-stadt-bern` | GLP Stadt Bern | be.glp.swiss, category wahlkreis-stadt-bern |
+| `glp-lab` | glp lab (CinCin, MV, Ideenküche …) | glplab.ch/veranstaltungen + glp.swiss category glp-lab |
+| `jglp` | Junge Grünliberale | be.glp.swiss, titles containing "jglp" |
+| `moral-ambition` | Moral Ambition events in Switzerland | Eventfrog search "moral ambition" |
+| `venalu` | VENALU – Verein Nachhaltigkeit Luzern | venalu.ch (Wix Events) |
 
 Behaviour: past events are kept, events that disappear from a page are removed,
 and if a source fails, its previous events are kept and the workflow run fails (GitHub emails you).
@@ -177,5 +188,12 @@ python -m feeds.build
 
 1. Same page type (a fatamorgana.ch event page): just add another entry in `feeds/config.yaml`
    (`type: fatamorgana_event`, `url: ...`).
-2. New site: add `feeds/sources/<site>.py` with `fetch(cfg, tz) -> list[Event]`
+2. Generic source types:
+   - `eventin`: WordPress sites with the Eventin plugin (all `*.glp.swiss` sites);
+     filter with `categories`, `exclude_categories`, `title_include`, `title_exclude`
+   - `jsonld_links`: a listing page linking to pages with schema.org Event data
+     (Eventfrog searches/organizer pages, Wix Events sites); `link_pattern`, `include`
+   - `glplab`: glplab.ch events page
+   Add `allow_empty: true` where "no events right now" is normal.
+3. New site: add `feeds/sources/<site>.py` with `fetch(cfg, tz) -> list[Event]`
    and register it in `feeds/sources/__init__.py` under a new `type`.

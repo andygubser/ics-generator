@@ -5,8 +5,12 @@
 #
 # To add a new source: add an entry under `sources` of an existing feed
 # (or add a new feed). `type` must be registered in feeds/sources/__init__.py.
+#
+# Per source: `allow_empty: true` means "no events right now" is not an error
+# (otherwise an empty result fails the run and the old events are kept).
 
 timezone: Europe/Zurich
+keep_past_days: 30   # older events from pages/APIs are not added (already published ones stay)
 
 feeds:
   - id: spielnacht
@@ -19,3 +23,71 @@ feeds:
         default_start: "19:30"
         default_end: "00:30"
         location: DracheNäscht, Rathausgasse 52, 3011 Bern
+
+  - id: glp-schweiz
+    name: GLP Schweiz
+    description: Agenda der Grünliberalen Schweiz (glp.swiss/aktuelles/agenda)
+    sources:
+      - type: eventin
+        site: https://glp.swiss
+        # Lab events go to the glp-lab feed. Vorstandssitzung = internal board
+        # meetings; remove it from this list to get them too.
+        exclude_categories: [glp-lab, pvl-lab, vorstandssitzung]
+
+  - id: glp-kanton-bern
+    name: GLP Kanton Bern
+    description: Kantonale Anlässe der Grünliberalen Kanton Bern (be.glp.swiss/agenda)
+    sources:
+      - type: eventin
+        site: https://be.glp.swiss
+        categories: [kanton-bern, event-kanton-bern]
+
+  - id: glp-stadt-bern
+    name: GLP Stadt Bern
+    description: Anlässe der Grünliberalen Stadt Bern (be.glp.swiss, Wahlkreis Stadt Bern)
+    sources:
+      - type: eventin
+        site: https://be.glp.swiss
+        categories: [wahlkreis-stadt-bern]
+        allow_empty: true
+
+  - id: glp-lab
+    name: glp lab
+    description: Events des glp lab (glplab.ch/veranstaltungen und glp.swiss)
+    dedupe_by_start: true   # same event can be listed on both sites
+    sources:
+      - type: glplab
+        url: https://www.glplab.ch/veranstaltungen/
+      - type: eventin
+        site: https://glp.swiss
+        categories: [glp-lab]
+        allow_empty: true
+
+  - id: jglp
+    name: Junge Grünliberale (jglp)
+    description: jglp-Anlässe auf be.glp.swiss (die nationale jglp-Website ist zurzeit offline)
+    sources:
+      - type: eventin
+        site: https://be.glp.swiss
+        title_include: "jglp|junge grünliberale"
+        allow_empty: true
+
+  - id: moral-ambition
+    name: Moral Ambition Switzerland
+    description: Moral Ambition Anlässe in der Schweiz (Suche auf Eventfrog)
+    sources:
+      - type: jsonld_links
+        url: https://eventfrog.ch/de/events.html?searchTerm=moral%20ambition
+        link_pattern: "eventfrog\\.ch/de/p/"
+        include: "moral ambition"   # Eventfrog search is fuzzy
+        default_hours: 3
+        allow_empty: true
+
+  - id: venalu
+    name: VENALU
+    description: Events von VENALU – Verein Nachhaltigkeit Luzern (venalu.ch)
+    sources:
+      - type: jsonld_links
+        url: https://www.venalu.ch/
+        link_pattern: "venalu\\.ch/event-details/"
+        allow_empty: true
