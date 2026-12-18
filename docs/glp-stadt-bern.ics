@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//andygubser//ics-generator//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Anlässe der Grünliberalen Stadt Bern (be.glp.swiss\, Wahlkr
+ eis Stadt Bern)
+X-WR-CALNAME:GLP Stadt Bern
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Europe/Zurich
+END:VCALENDAR

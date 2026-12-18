@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//andygubser//ics-generator//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:jglp-Anlässe auf be.glp.swiss (die nationale jglp-Website is
+ t zurzeit offline)
+X-WR-CALNAME:Junge Grünliberale (jglp)
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Europe/Zurich
+END:VCALENDAR

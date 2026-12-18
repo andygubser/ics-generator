@@ -9,48 +9,288 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Zurich
 BEGIN:VEVENT
+SUMMARY:Mittags-Lunch Frauennetzwerk GLP Kt. Bern
+DTSTART;TZID=Europe/Zurich:20261201T114500
+DTEND;TZID=Europe/Zurich:20261201T133000
+DTSTAMP:20261218T122431Z
+UID:1efae4f78a735659@ics-generator
+DESCRIPTION:Sei dabei am Mittags-Lunch Frauennetzwerk GLP Kanton Bern.Wan
+ n: Dienstag\, 1. Dezember 2026\, 11.45 - 13.30 UhrWo: Sitzungszimmer im B
+ üro GLP Kanton Bern\, Mon ...\n\nhttps://be.glp.swiss/etn/mittags-lunch-f
+ rauennetzwerk-glp-kt-bern/
+LOCATION:Sitzungszimmer im Büro GLP Kanton Bern\, Monbijoustrasse 30
+URL:https://be.glp.swiss/etn/mittags-lunch-frauennetzwerk-glp-kt-bern/
+X-ICSGEN-SOURCE:eventin|https://be.glp.swiss
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Frauen-Power für die Nationalratswahlen 2027!
+DTSTART;TZID=Europe/Zurich:20270119T181500
+DTEND;TZID=Europe/Zurich:20270119T190000
+DTSTAMP:20261218T122431Z
+UID:3f861563e4719d7b@ics-generator
+DESCRIPTION:Noch vor unserer Mitgliederversammlung findet ein Info-Anlass 
+ für Frauen rund um die Nationalratswahlen und die Kandidaturmöglichkeite
+ n 2027 statt. Du erfäh ...\n\nhttps://be.glp.swiss/etn/frauen-power-fuer-
+ die-nationalratswahlen-2027/
+LOCATION:Kongresszentrum Kreuz\, Zeughausgasse 41\, Bern
+URL:https://be.glp.swiss/etn/frauen-power-fuer-die-nationalratswahlen-2027
+ /
+X-ICSGEN-SOURCE:eventin|https://be.glp.swiss
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mitgliederversammlung Kanton Bern Winter
+DTSTART;TZID=Europe/Zurich:20270119T190000
+DTEND;TZID=Europe/Zurich:20270119T210000
+DTSTAMP:20261218T122431Z
+UID:efb31a6a0d5eafb2@ics-generator
+DESCRIPTION:Die Einladung wurde an alle Mitglieder und Sympathisantinnen u
+ nd Sympathisanten per Mail gesendet. Keine Einladung erhalten? Melde dich 
+ bei be@grunliberale.ch!\n\nhttps://be.glp.swiss/etn/mitgliederversammlung-
+ kanton-bern-winter/
+LOCATION:Kongresszentrum Kreuz\, Zeughausgasse 41\, 3011 Bern
+URL:https://be.glp.swiss/etn/mitgliederversammlung-kanton-bern-winter/
+X-ICSGEN-SOURCE:eventin|https://be.glp.swiss
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Delegiertenversammlung
+DTSTART;TZID=Europe/Zurich:20270123T100000
+DTEND;TZID=Europe/Zurich:20270123T160000
+DTSTAMP:20261218T122420Z
+UID:ec909e6b745f0c00@ics-generator
+DESCRIPTION:https://glp.swiss/events/delegiertenversammlung-11/
+LOCATION:tbd
+URL:https://glp.swiss/events/delegiertenversammlung-11/
+X-ICSGEN-SOURCE:eventin|https://glp.swiss
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270129T193000
 DTEND;TZID=Europe/Zurich:20270130T003000
-DTSTAMP:20261206T164441Z
+DTSTAMP:20261218T122316Z
 UID:aeb52daf64df4e3f@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern
 URL:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49635444
+X-ICSGEN-SOURCE:fatamorgana_event|https://fatamorgana.ch/anlaesse/spielnac
+ ht-im-drachenaescht-49635444
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CinCin in Zürich🍻
+DTSTART;TZID=Europe/Zurich:20270203T183000
+DTEND;TZID=Europe/Zurich:20270203T203000
+DTSTAMP:20261218T122542Z
+UID:a2d6d72f60ad1c9b@ics-generator
+DESCRIPTION:Dich erwartet ein lustiges Debattierspiel und spannende Diskus
+ sionen mit unserer Community.\n\nhttps://www.glplab.ch/2026/11/27/cincin-i
+ n-zuerich/
+LOCATION:Zürich\, Location\, tbc
+URL:https://www.glplab.ch/2026/11/27/cincin-in-zuerich/
+X-ICSGEN-SOURCE:glplab|https://www.glplab.ch/veranstaltungen/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270212T193000
 DTEND;TZID=Europe/Zurich:20270213T003000
-DTSTAMP:20261206T164441Z
+DTSTAMP:20261218T122316Z
 UID:664b431750817b98@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern
 URL:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49635444
+X-ICSGEN-SOURCE:fatamorgana_event|https://fatamorgana.ch/anlaesse/spielnac
+ ht-im-drachenaescht-49635444
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270312T193000
 DTEND;TZID=Europe/Zurich:20270313T003000
-DTSTAMP:20261206T164441Z
+DTSTAMP:20261218T122316Z
 UID:98948e8b1f3aabd5@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern
 URL:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49635444
+X-ICSGEN-SOURCE:fatamorgana_event|https://fatamorgana.ch/anlaesse/spielnac
+ ht-im-drachenaescht-49635444
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Online-MV 👩‍💻
+DTSTART;TZID=Europe/Zurich:20270315T190000
+DTEND;TZID=Europe/Zurich:20270315T203000
+DTSTAMP:20261218T122542Z
+UID:2c19a0d00e7af676@ics-generator
+DESCRIPTION:Unsere ordentliche Mitgliederversammlung. Für Mitglieder und 
+ Interessierte.\n\nhttps://www.glplab.ch/2026/12/18/lab-mv-online/
+LOCATION:Online\, Link bei Anmeldung
+URL:https://www.glplab.ch/2026/12/18/lab-mv-online/
+X-ICSGEN-SOURCE:glplab|https://www.glplab.ch/veranstaltungen/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Netzwerktreffen (offene Vorstandssitzung) der queerGLP
+DTSTART;TZID=Europe/Zurich:20270407T183000
+DTEND;TZID=Europe/Zurich:20270407T200000
+DTSTAMP:20261218T122420Z
+UID:7bec87637d260fba@ics-generator
+DESCRIPTION:Wir besprechen aktuelle Themen aus der Politik und planen komm
+ ende Events!\n\nhttps://glp.swiss/events/netzwerktreffen-offene-vorstandss
+ itzung-2/
+LOCATION:genauere Angaben folgen
+URL:https://glp.swiss/events/netzwerktreffen-offene-vorstandssitzung-2/
+X-ICSGEN-SOURCE:eventin|https://glp.swiss
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CinCin in Zug 🍹
+DTSTART;TZID=Europe/Zurich:20270407T183000
+DTEND;TZID=Europe/Zurich:20270407T203000
+DTSTAMP:20261218T122542Z
+UID:0e94208a98830457@ics-generator
+DESCRIPTION:Nach einem Input zu Cybersecurity kannst du dich mit gleich- u
+ nd ähnlichgesinnten austauschen.\n\nhttps://www.glplab.ch/2026/12/18/cinc
+ in-in-zug/
+LOCATION:Zug\, Park Tower
+URL:https://www.glplab.ch/2026/12/18/cincin-in-zug/
+X-ICSGEN-SOURCE:glplab|https://www.glplab.ch/veranstaltungen/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Delegiertenversammlung
+DTSTART;TZID=Europe/Zurich:20270417T100000
+DTEND;TZID=Europe/Zurich:20270417T160000
+DTSTAMP:20261218T122420Z
+UID:e1674fbf44adfa42@ics-generator
+DESCRIPTION:https://glp.swiss/events/delegiertenversammlung-12/
+LOCATION:tbd
+URL:https://glp.swiss/events/delegiertenversammlung-12/
+X-ICSGEN-SOURCE:eventin|https://glp.swiss
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270423T193000
 DTEND;TZID=Europe/Zurich:20270424T003000
-DTSTAMP:20261206T164441Z
+DTSTAMP:20261218T122316Z
 UID:508ca8d04baf207f@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
 LOCATION:DracheNäscht\, Rathausgasse 52\, 3011 Bern
 URL:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49635444
+X-ICSGEN-SOURCE:fatamorgana_event|https://fatamorgana.ch/anlaesse/spielnac
+ ht-im-drachenaescht-49635444
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zurich Pride
+DTSTART;TZID=Europe/Zurich:20270612T120000
+DTEND;TZID=Europe/Zurich:20270612T200000
+DTSTAMP:20261218T122420Z
+UID:ecdf53ba71595ddf@ics-generator
+DESCRIPTION:Am Freitag 11. & Samstag 12. Juni 2027 findet in Zürich die Z
+ urich Pride statt. Wir möchten bei der Demonstration am 12. Juni gemeinsa
+ m als JGLP\, GLP Zü ...\n\nhttps://glp.swiss/events/zurich-pride/
+LOCATION:Zürich
+URL:https://glp.swiss/events/zurich-pride/
+X-ICSGEN-SOURCE:eventin|https://glp.swiss
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Geneva Pride – 30th anniversary of Romandie Pride
+DTSTART;TZID=Europe/Zurich:20270710T120000
+DTEND;TZID=Europe/Zurich:20270710T200000
+DTSTAMP:20261218T122420Z
+UID:0cf116b82e61a13c@ics-generator
+DESCRIPTION:Am Samstag\, 10. Juli 2027 findet die Geneva Pride statt.Begle
+ ite uns an diesen tollen Anlässen und komm vorbei\, um deine Unterstützu
+ ng für eine liberalere S ...\n\nhttps://glp.swiss/events/zurich-pride-2/
+LOCATION:Genf
+URL:https://glp.swiss/events/zurich-pride-2/
+X-ICSGEN-SOURCE:eventin|https://glp.swiss
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Delegiertenversammlung
+DTSTART;TZID=Europe/Zurich:20270821T100000
+DTEND;TZID=Europe/Zurich:20270821T160000
+DTSTAMP:20261218T122420Z
+UID:425fab1c3907b4e2@ics-generator
+DESCRIPTION:https://glp.swiss/events/delegiertenversammlung-13/
+LOCATION:tbd
+URL:https://glp.swiss/events/delegiertenversammlung-13/
+X-ICSGEN-SOURCE:eventin|https://glp.swiss
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mitgliederversammlung Kanton Bern Sommer
+DTSTART;TZID=Europe/Zurich:20270824T190000
+DTEND;TZID=Europe/Zurich:20270824T210000
+DTSTAMP:20261218T122431Z
+UID:585a6f84fe418547@ics-generator
+DESCRIPTION:Die Einladung wurde an alle Mitglieder und Sympathisantinnen u
+ nd Sympathisanten per Mail gesendet. Keine Einladung erhalten? Melde dich 
+ bei be@grunliberale.ch!\n\nhttps://be.glp.swiss/etn/mitgliederversammlung-
+ kanton-bern-sommer-3/
+LOCATION:Online (Der Link wird nach Ablauf der Anmeldefrist versendet.)
+URL:https://be.glp.swiss/etn/mitgliederversammlung-kanton-bern-sommer-3/
+X-ICSGEN-SOURCE:eventin|https://be.glp.swiss
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Netzwerktreffen (offene Vorstandssitzung) der queerGLP
+DTSTART;TZID=Europe/Zurich:20270909T183000
+DTEND;TZID=Europe/Zurich:20270909T200000
+DTSTAMP:20261218T122420Z
+UID:f7aa62d5fe28140a@ics-generator
+DESCRIPTION:Wir besprechen aktuelle Themen aus der Politik und planen komm
+ ende Events!\n\nhttps://glp.swiss/events/netzwerktreffen-offene-vorstandss
+ itzung-3/
+LOCATION:genauere Angaben folgen
+URL:https://glp.swiss/events/netzwerktreffen-offene-vorstandssitzung-3/
+X-ICSGEN-SOURCE:eventin|https://glp.swiss
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CinCin in Zürich 🍸
+DTSTART;TZID=Europe/Zurich:20271103T183000
+DTEND;TZID=Europe/Zurich:20271103T203000
+DTSTAMP:20261218T122542Z
+UID:af9edf3d691cd54c@ics-generator
+DESCRIPTION:Lass uns bei einem Drink über spannende Projekte und deine Vi
+ sionen sprechen. Wir freuen uns\, mit dir anzustossen.\n\nhttps://www.glpl
+ ab.ch/2026/12/18/cincin-in-zuerich-2/
+LOCATION:Zürich\, Location\, tbc
+URL:https://www.glplab.ch/2026/12/18/cincin-in-zuerich-2/
+X-ICSGEN-SOURCE:glplab|https://www.glplab.ch/veranstaltungen/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mitgliederversammlung Kanton Bern Herbst
+DTSTART;TZID=Europe/Zurich:20271110T190000
+DTEND;TZID=Europe/Zurich:20271110T210000
+DTSTAMP:20261218T122431Z
+UID:a9456aebfc1b0172@ics-generator
+DESCRIPTION:Die Einladung wurde an alle Mitglieder und Sympathisantinnen u
+ nd Sympathisanten per Mail gesendet. Keine Einladung erhalten? Melde dich 
+ bei be@grunliberale.ch!\n\nhttps://be.glp.swiss/etn/mitgliederversammlung-
+ kanton-bern-herbst-2/
+LOCATION:Online (Der Link wird nach Ablauf der Anmeldefrist versendet.)
+URL:https://be.glp.swiss/etn/mitgliederversammlung-kanton-bern-herbst-2/
+X-ICSGEN-SOURCE:eventin|https://be.glp.swiss
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Delegiertenversammlung
+DTSTART;TZID=Europe/Zurich:20271113T100000
+DTEND;TZID=Europe/Zurich:20271113T160000
+DTSTAMP:20261218T122420Z
+UID:6a7cf93da4466c14@ics-generator
+DESCRIPTION:https://glp.swiss/events/delegiertenversammlung-14/
+LOCATION:tbd
+URL:https://glp.swiss/events/delegiertenversammlung-14/
+X-ICSGEN-SOURCE:eventin|https://glp.swiss
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Netzwerktreffen (offene Vorstandssitzung) der queerGLP
+DTSTART;TZID=Europe/Zurich:20271116T183000
+DTEND;TZID=Europe/Zurich:20271116T200000
+DTSTAMP:20261218T122420Z
+UID:5ca832cf9f8fa23d@ics-generator
+DESCRIPTION:Wir besprechen aktuelle Themen aus der Politik und planen komm
+ ende Events!\n\nhttps://glp.swiss/events/netzwerktreffen-offene-vorstandss
+ itzung-der-queerglp/
+LOCATION:Zoom
+URL:https://glp.swiss/events/netzwerktreffen-offene-vorstandssitzung-der-q
+ ueerglp/
+X-ICSGEN-SOURCE:eventin|https://glp.swiss
 END:VEVENT
 BEGIN:VTIMEZONE
 TZID:Europe/Zurich
