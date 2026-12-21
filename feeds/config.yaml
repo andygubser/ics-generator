@@ -44,11 +44,14 @@ feeds:
 
   - id: glp-stadt-bern
     name: GLP Stadt Bern
-    description: Anlässe der Grünliberalen Stadt Bern (be.glp.swiss, Wahlkreis Stadt Bern)
+    description: Anlässe der Grünliberalen Stadt Bern (be.glp.swiss/stadt-bern, Agenda)
     sources:
       - type: eventin
         site: https://be.glp.swiss
         categories: [wahlkreis-stadt-bern]
+        # Many Stadt Bern event pages show no date box; their date is then read
+        # from the page text or from this agenda page.
+        listing_url: https://be.glp.swiss/stadt-bern/stadt-bern-aktuelles/stadt-bern-agenda/
         allow_empty: true
 
   - id: glp-lab
@@ -65,8 +68,15 @@ feeds:
 
   - id: jglp
     name: Junge Grünliberale (jglp)
-    description: jglp-Anlässe auf be.glp.swiss (die nationale jglp-Website ist zurzeit offline)
+    description: Anlässe der jglp Bern (bern.jungegrunliberale.ch), der jglp Schweiz (jungegrunliberale.ch) und jglp-Anlässe auf be.glp.swiss
+    dedupe_by_start: true   # the same Regiotreff can be listed on two sites
     sources:
+      - type: date_cards     # "Events" section on the home page
+        url: https://bern.jungegrunliberale.ch/
+      - type: date_cards     # "Nächste Events" section on the home page
+        url: https://jungegrunliberale.ch/
+        title_prefix: "jglp Schweiz: "
+        allow_empty: true   # short list, can be empty
       - type: eventin
         site: https://be.glp.swiss
         title_include: "jglp|junge grünliberale"
