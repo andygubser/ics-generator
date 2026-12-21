@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:Delegiertenversammlung
 DTSTART;TZID=Europe/Zurich:20270123T100000
 DTEND;TZID=Europe/Zurich:20270123T160000
-DTSTAMP:20261218T123157Z
+DTSTAMP:20261221T175251Z
 UID:ec909e6b745f0c00@ics-generator
 DESCRIPTION:https://glp.swiss/events/delegiertenversammlung-11/
 LOCATION:tbd
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:Netzwerktreffen (offene Vorstandssitzung) der queerGLP
 DTSTART;TZID=Europe/Zurich:20270209T183000
 DTEND;TZID=Europe/Zurich:20270209T210000
-DTSTAMP:20261218T123157Z
+DTSTAMP:20261221T175251Z
 UID:cfa0e493293a5bfb@ics-generator
 DESCRIPTION:Wir besprechen aktuelle Themen aus der Politik und planen komm
  ende Events!\n\nhttps://glp.swiss/events/netzwerktreffen-offene-vorstandss
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:Netzwerktreffen (offene Vorstandssitzung) der queerGLP
 DTSTART;TZID=Europe/Zurich:20270407T183000
 DTEND;TZID=Europe/Zurich:20270407T200000
-DTSTAMP:20261218T123157Z
+DTSTAMP:20261221T175251Z
 UID:7bec87637d260fba@ics-generator
 DESCRIPTION:Wir besprechen aktuelle Themen aus der Politik und planen komm
  ende Events!\n\nhttps://glp.swiss/events/netzwerktreffen-offene-vorstandss
@@ -50,7 +50,7 @@ BEGIN:VEVENT
 SUMMARY:Delegiertenversammlung
 DTSTART;TZID=Europe/Zurich:20270417T100000
 DTEND;TZID=Europe/Zurich:20270417T160000
-DTSTAMP:20261218T123157Z
+DTSTAMP:20261221T175251Z
 UID:e1674fbf44adfa42@ics-generator
 DESCRIPTION:https://glp.swiss/events/delegiertenversammlung-12/
 LOCATION:tbd
@@ -61,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:Zurich Pride
 DTSTART;TZID=Europe/Zurich:20270612T120000
 DTEND;TZID=Europe/Zurich:20270612T200000
-DTSTAMP:20261218T123157Z
+DTSTAMP:20261221T175251Z
 UID:ecdf53ba71595ddf@ics-generator
 DESCRIPTION:Am Freitag 11. & Samstag 12. Juni 2027 findet in Zürich die Z
  urich Pride statt. Wir möchten bei der Demonstration am 12. Juni gemeinsa
@@ -74,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:Geneva Pride – 30th anniversary of Romandie Pride
 DTSTART;TZID=Europe/Zurich:20270710T120000
 DTEND;TZID=Europe/Zurich:20270710T200000
-DTSTAMP:20261218T123157Z
+DTSTAMP:20261221T175251Z
 UID:0cf116b82e61a13c@ics-generator
 DESCRIPTION:Am Samstag\, 10. Juli 2027 findet die Geneva Pride statt.Begle
  ite uns an diesen tollen Anlässen und komm vorbei\, um deine Unterstützu
@@ -87,7 +87,7 @@ BEGIN:VEVENT
 SUMMARY:Delegiertenversammlung
 DTSTART;TZID=Europe/Zurich:20270821T100000
 DTEND;TZID=Europe/Zurich:20270821T160000
-DTSTAMP:20261218T123157Z
+DTSTAMP:20261221T175251Z
 UID:425fab1c3907b4e2@ics-generator
 DESCRIPTION:https://glp.swiss/events/delegiertenversammlung-13/
 LOCATION:tbd
@@ -98,7 +98,7 @@ BEGIN:VEVENT
 SUMMARY:Netzwerktreffen (offene Vorstandssitzung) der queerGLP
 DTSTART;TZID=Europe/Zurich:20270909T183000
 DTEND;TZID=Europe/Zurich:20270909T200000
-DTSTAMP:20261218T123157Z
+DTSTAMP:20261221T175251Z
 UID:f7aa62d5fe28140a@ics-generator
 DESCRIPTION:Wir besprechen aktuelle Themen aus der Politik und planen komm
  ende Events!\n\nhttps://glp.swiss/events/netzwerktreffen-offene-vorstandss
@@ -111,7 +111,7 @@ BEGIN:VEVENT
 SUMMARY:Delegiertenversammlung
 DTSTART;TZID=Europe/Zurich:20271113T100000
 DTEND;TZID=Europe/Zurich:20271113T160000
-DTSTAMP:20261218T123157Z
+DTSTAMP:20261221T175251Z
 UID:6a7cf93da4466c14@ics-generator
 DESCRIPTION:https://glp.swiss/events/delegiertenversammlung-14/
 LOCATION:tbd
@@ -122,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:Netzwerktreffen (offene Vorstandssitzung) der queerGLP
 DTSTART;TZID=Europe/Zurich:20271116T183000
 DTEND;TZID=Europe/Zurich:20271116T200000
-DTSTAMP:20261218T123157Z
+DTSTAMP:20261221T175251Z
 UID:5ca832cf9f8fa23d@ics-generator
 DESCRIPTION:Wir besprechen aktuelle Themen aus der Politik und planen komm
  ende Events!\n\nhttps://glp.swiss/events/netzwerktreffen-offene-vorstandss
