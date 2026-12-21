@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270129T193000
 DTEND;TZID=Europe/Zurich:20270130T003000
-DTSTAMP:20261218T123057Z
+DTSTAMP:20261221T175506Z
 UID:aeb52daf64df4e3f@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270212T193000
 DTEND;TZID=Europe/Zurich:20270213T003000
-DTSTAMP:20261218T123057Z
+DTSTAMP:20261221T175506Z
 UID:664b431750817b98@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
@@ -39,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270312T193000
 DTEND;TZID=Europe/Zurich:20270313T003000
-DTSTAMP:20261218T123057Z
+DTSTAMP:20261221T175506Z
 UID:98948e8b1f3aabd5@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444
@@ -52,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:Spielnacht im DracheNäscht
 DTSTART;TZID=Europe/Zurich:20270423T193000
 DTEND;TZID=Europe/Zurich:20270424T003000
-DTSTAMP:20261218T123057Z
+DTSTAMP:20261221T175506Z
 UID:508ca8d04baf207f@ics-generator
 DESCRIPTION:https://fatamorgana.ch/anlaesse/spielnacht-im-drachenaescht-49
  635444

@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:CinCin in Zürich🍻
 DTSTART;TZID=Europe/Zurich:20270203T183000
 DTEND;TZID=Europe/Zurich:20270203T203000
-DTSTAMP:20261218T123254Z
+DTSTAMP:20261221T175616Z
 UID:a2d6d72f60ad1c9b@ics-generator
 DESCRIPTION:Dich erwartet ein lustiges Debattierspiel und spannende Diskus
  sionen mit unserer Community.\n\nhttps://www.glplab.ch/2026/11/27/cincin-i
@@ -25,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Online-MV 👩‍💻
 DTSTART;TZID=Europe/Zurich:20270315T190000
 DTEND;TZID=Europe/Zurich:20270315T203000
-DTSTAMP:20261218T123254Z
+DTSTAMP:20261221T175616Z
 UID:2c19a0d00e7af676@ics-generator
 DESCRIPTION:Unsere ordentliche Mitgliederversammlung. Für Mitglieder und 
  Interessierte.\n\nhttps://www.glplab.ch/2026/12/18/lab-mv-online/
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:CinCin in Zug 🍹
 DTSTART;TZID=Europe/Zurich:20270407T183000
 DTEND;TZID=Europe/Zurich:20270407T203000
-DTSTAMP:20261218T123254Z
+DTSTAMP:20261221T175616Z
 UID:0e94208a98830457@ics-generator
 DESCRIPTION:Nach einem Input zu Cybersecurity kannst du dich mit gleich- u
  nd ähnlichgesinnten austauschen.\n\nhttps://www.glplab.ch/2026/12/18/cinc
@@ -50,7 +50,7 @@ BEGIN:VEVENT
 SUMMARY:CinCin in Zürich 🍸
 DTSTART;TZID=Europe/Zurich:20271103T183000
 DTEND;TZID=Europe/Zurich:20271103T203000
-DTSTAMP:20261218T123254Z
+DTSTAMP:20261221T175616Z
 UID:af9edf3d691cd54c@ics-generator
 DESCRIPTION:Lass uns bei einem Drink über spannende Projekte und deine Vi
  sionen sprechen. Wir freuen uns\, mit dir anzustossen.\n\nhttps://www.glpl
