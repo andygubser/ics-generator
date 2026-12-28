@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:Regiotreff - jglp Thun
 DTSTART;TZID=Europe/Zurich:20261231T190000
 DTEND;TZID=Europe/Zurich:20261231T210000
-DTSTAMP:20261221T175632Z
+DTSTAMP:20261228T141849Z
 UID:13565f1a3bd325e6@ics-generator
 DESCRIPTION:offen für alle\, Anmeldung:\nhttps://forms.office.com/pages/r
  esponsepage.aspx?id=FODlOj9IP0m3Onoyp7qHu8ucJ3zqB9xDlZ0EaxrUrC1UQlNJM1VENE
@@ -30,7 +30,7 @@ BEGIN:VEVENT
 SUMMARY:Regiotreff - jglp Thun
 DTSTART;TZID=Europe/Zurich:20270128T190000
 DTEND;TZID=Europe/Zurich:20270128T210000
-DTSTAMP:20261221T175632Z
+DTSTAMP:20261228T141849Z
 UID:892c5d3ac17b5d62@ics-generator
 DESCRIPTION:offen für alle\, Anmeldung:\nhttps://forms.office.com/pages/r
  esponsepage.aspx?id=FODlOj9IP0m3Onoyp7qHu8ucJ3zqB9xDlZ0EaxrUrC1UQlNJM1VENE
@@ -47,7 +47,7 @@ BEGIN:VEVENT
 SUMMARY:Regiotreff - JGLP Bärn
 DTSTART;TZID=Europe/Zurich:20270201T190000
 DTEND;TZID=Europe/Zurich:20270201T210000
-DTSTAMP:20261221T175632Z
+DTSTAMP:20261228T141849Z
 UID:760383ee8cc790ab@ics-generator
 DESCRIPTION:https://bern.jungegrunliberale.ch/
 LOCATION:Simmentaler Brewhouse\, Bahnhofpl. 10a\, 3011 Bern\, Schweiz
@@ -58,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:jglp Schweiz: Skiweekend
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261221T175632Z
+DTSTAMP:20261228T141849Z
 UID:96d0d34463a43add@ics-generator
 DESCRIPTION:https://jungegrunliberale.ch/
 URL:https://jungegrunliberale.ch/
@@ -68,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:jglp Schweiz: ABSTIMMUNGSSONNTAG
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-DTSTAMP:20261221T175632Z
+DTSTAMP:20261228T141849Z
 UID:7d04029423ee4da3@ics-generator
 DESCRIPTION:https://jungegrunliberale.ch/
 URL:https://jungegrunliberale.ch/
@@ -78,7 +78,7 @@ BEGIN:VEVENT
 SUMMARY:jglp Schweiz: Frühlingssession
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-DTSTAMP:20261221T175632Z
+DTSTAMP:20261228T141849Z
 UID:171b8fda9930419f@ics-generator
 DESCRIPTION:https://jungegrunliberale.ch/
 URL:https://jungegrunliberale.ch/
